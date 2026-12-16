@@ -1,6 +1,6 @@
-# SAP BDC Working Capital 360 — Public (anonymous) build
+# SAP BDC Working Capital — Public (anonymous) build
 
-A static, no-login public build of the SAP BDC Working Capital 360 dashboard, deployed to
+A static, no-login public build of the SAP BDC Working Capital dashboard, deployed to
 GitHub Pages. Dashboards render from a **point-in-time data snapshot** (no Snowflake
 connection, no credentials in the browser). The app opens on the Executive Dashboard.
 
@@ -48,11 +48,11 @@ Commit and push — Actions redeploys.
 
 ```bash
 npm ci
-VITE_STATIC=1 BASE_PATH=/working-capital-360-public/ npx vite build
-BASE_PATH=/working-capital-360-public/ npx vite preview --port 4185
+VITE_STATIC=1 BASE_PATH=/sap-bdc-working-capital-public/ npx vite build
+BASE_PATH=/sap-bdc-working-capital-public/ npx vite preview --port 4185
 ```
 
 ## Deploy
 
 Push to `main` → `.github/workflows/deploy.yml` builds with
-`BASE_PATH=/working-capital-360-public/` and publishes `dist/` to GitHub Pages.
+`BASE_PATH=/sap-bdc-working-capital-public/` and publishes `dist/` to GitHub Pages.
